@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you cite this research snapshot, use the metadata below."
+title: "nhentai Translation Research: December 2026 Snapshot"
+type: report
+authors:
+  - name: "longkidkoolstar"
+repository-code: "https://github.com/longkidkoolstar/nhentai-translation-research"
+url: "https://github.com/longkidkoolstar/nhentai-translation-research"
+abstract: "A frozen, metadata-only snapshot of nhentai's Popular Now block, Japanese-language raw rankings, and a hand-ranked shortlist of English-translation candidates for December 21, 2026 (UTC)."
+keywords:
+  - nhentai
+  - translation
+  - popularity
+  - adult-research
+  - ranking
+license: MIT
+date-released: "2026-12-25"

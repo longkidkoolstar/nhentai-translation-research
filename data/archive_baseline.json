@@ -1,0 +1,49 @@
+{
+  "label": "Exploratory archived-front-page baseline (separate study in the same workspace)",
+  "source": "Wayback Machine captures of the nhentai front page, 2023-2026; parser validated on 5 popular + 25 newest per capture",
+  "capture_database_successful_captures": 533,
+  "reported_model_sample_captures": 508,
+  "uploaded_galleries_observed": 8118,
+  "distinct_popular_works": 1220,
+  "positive_upload_then_popular_matches": 81,
+  "english_title_uploads": {
+    "hits": 66,
+    "total": 1340,
+    "rate": 0.0493
+  },
+  "other_uploads": {
+    "hits": 15,
+    "total": 6778,
+    "rate": 0.0022
+  },
+  "english_vs_other_rate_ratio": 22.26,
+  "dense_window": {
+    "captures": 209,
+    "median_gap_minutes": 56,
+    "new_popular_entries_per_day": 3.1,
+    "new_uploads_per_day": 185,
+    "implied_base_rate": 0.017,
+    "observed_in_window": {
+      "hits": 22,
+      "uploads": 1660,
+      "rate": 0.0133
+    },
+    "median_popular_residency_hours": 42.5,
+    "new_popular_entries_per_day_basis": "3.1 new entries/day / 185 uploads/day = 1.7% implied base rate"
+  },
+  "within_english_model": {
+    "heldout_n": 359,
+    "base_rate": 0.039,
+    "auc": 0.775,
+    "best_simple_text_baseline_auc": 0.624,
+    "precision_at_25": 0.12,
+    "text_baseline_precision_at_25": 0.08
+  },
+  "caveats": [
+    "Only 81 observed positives; exploratory and small.",
+    "Capture gaps mean absence of a Popular Now label is not proof of failure.",
+    "Favorites and tag count are post-treatment outcomes and must not be used as clean predictors.",
+    "Artist-history features were unstable (~1.9 works per artist)."
+  ],
+  "role_in_this_repo": "Context only; not used as the score for the five-title shortlist."
+}

@@ -1,0 +1,8 @@
+gallery_id,checked_on_utc,english_status,english_gallery_id,english_pages,english_favorites,rough_or_mtl,notes
+707103,2026-12-21,none_found,,,,,Exact series search returned part 1 only; artist English catalogue had four older entries.
+706293,2026-12-21,exists_rough,706907,65,5906,yes,Fully localized English title; tagged rough translation. Missed during first title-fragment search; caught via artist catalogue.
+707214,2026-12-21,none_found,,,,,Artist English catalogue contained two older entries only.
+707428,2026-12-21,none_found,,,,,All 20 English entries returned for artist inspected; no match.
+706886,2026-12-21,none_found,,,,,Four English entries returned for artist; no match.
+707088,2026-12-21,none_found,,,,,Distinctive title fragment returned no English match; artist history not deeply assessed.
+646277,2026-12-21,exists_usable,644972,61,11500,no,Existing English edition of 61-page Fanbox version; Japanese upload has 62 pages. Project-owner review judged existing English not MTL. Skip.
